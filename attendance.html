@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Class Attendance</title>
+        <meta name = "viewport" content = "width=device-width,initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <style>.student-card{
+
+  margin:10px;
+
+  padding:15px;
+
+  border-radius:12px;
+
+  border:2px solid #22c55e;
+
+  background:#dcfce7;
+
+  cursor:pointer;
+
+  transition:0.3s;
+
+}
+
+.student-card.absent{
+
+  border:2px solid #ef4444;
+
+  background:#fee2e2;
+
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <h2>📅 Attendance</h2>
+</div>
+<div class="card">
+  <h3>Select Class</h3>
+  <select id="classSelect">
+    <option value="class1">Class 1</option>
+    <option value="class2">Class 2</option>
+    <option value="class3">Class 3</option>
+    <option value="class4">Class 4</option>
+    <option value="class5">Class 5</option>
+    <option value="class6">Class 6</option>
+    <option value="class7">Class 7</option>
+    <option value="class8">Class 8</option>
+  </select>
+  <button onclick="loadAttendanceClass()">
+    Load Students
+  </button>
+</div>
+<div id="studentsContainer"></div>
+
+<div class="card">
+
+<label>Date:</label>
+<input type="date" id="attendanceDate"  style="padding: 5px;background-color: #838181;border-radius: 10px;text-align: center;position: absolute;left: 90px;color: white;font-size: 20px;width: 48%;"
+  ><br></div>
+
+<div class="card">
+<label style="position: absolute;left: 10px;color: black;" >password:</label>
+  <input
+    type="password"
+    id="attendancePassword"
+  style="padding: 5px;background-color: #838181;border-radius: 10px;text-align: center;position: absolute;left: 90px;color: white;font-size: 20px;width: 48%;"
+  ><br>
+  <br>
+  <button onclick="saveAttendance()">
+    Save Attendance
+  </button>
+</div>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script src="firebase.js"></script>
+<script src="attendanc.js"></script>
+</body>
+</html>

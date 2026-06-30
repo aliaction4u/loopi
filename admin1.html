@@ -1,0 +1,79 @@
+<head><title>student control</title>
+          <meta name = "viewport" content = "width=device-width,initial-scale=1.0">
+        <style>
+      body{
+        text-align:center;
+      }
+        </style>     
+        </head>
+
+<div class="card">
+    <h2>📅 Attendance History</h2>
+    <select id="historyClass">
+        <option value="">Choose Class</option>
+        <option value="class1">Class 1</option>
+        <option value="class2">Class 2</option>
+        <option value="class3">Class 3</option>
+        <option value="class4">Class 4</option>
+        <option value="class5">Class 5</option>
+        <option value="class6">Class 6</option>
+        <option value="class7">Class 7</option>
+        <option value="class8">Class 8</option>
+    </select>
+    <br><br>
+    <input type="date" id="historyDate">
+    <br><br>
+    <button onclick="loadAttendanceHistory()">
+        View Attendance
+    </button>
+    <div id="attendanceHistory"></div>
+</div>
+<div class="card">
+    <h2>👨‍🎓 Student  Viewer</h2>
+    <select id="profileClass" onchange="loadProfileStudents()">
+        <option value="">Choose Class</option>
+        <option value="class1">Class 1</option>
+        <option value="class2">Class 2</option>
+        <option value="class3">Class 3</option>
+        <option value="class4">Class 4</option>
+        <option value="class5">Class 5</option>
+        <option value="class6">Class 6</option>
+        <option value="class7">Class 7</option>
+        <option value="class8">Class 8</option>
+    </select>
+    <br><br>
+    <select id="profileStudent">
+        <option value="">Select Student</option>
+    </select>
+    <br><br>
+    <button onclick="viewStudentProfile()">
+      View Student
+    </button>
+    <div id="studentProfile"></div>
+</div>
+<div class="card">
+    <h2>🗑️ Delete Student</h2>
+   <select id="deleteClass" onchange="loadDeleteStudents()">
+        <option value="">Choose Class</option>
+        <option value="class1">Class 1</option>
+  <option value="class2">Class 2</option>
+        <option value="class3">Class 3</option>
+        <option value="class4">Class 4</option>
+        <option value="class5">Class 5</option>
+        <option value="class6">Class 6</option>
+        <option value="class7">Class 7</option>
+        <option value="class8">Class 8</option>
+    </select>
+    <br><br>
+    <select id="deleteStudent">
+        <option value="">Select Student</option>
+    </select>
+    <br><br>
+    <button onclick="deleteStudent()">
+        Delete Student
+    </button>
+</div>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script src="firebase.js" defer></script>
+<script src="admin1.js" defer></script>

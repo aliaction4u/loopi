@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>Student Dashboard</title>
+
+    <meta name="viewport"
+
+    content="width=device-width,initial-scale=1.0">
+
+    <link rel="stylesheet"
+
+    href="style.css">
+
+</head>
+
+<body>
+
+<div class="header">
+
+    <h2>📊 My Dashboard</h2>
+
+</div>
+
+<div class="card">
+
+    <h3>👨‍🎓 Student Name</h3>
+
+    <p id="studentName"></p>
+
+</div>
+
+<div class="card">
+
+    <h3>💰 Payment Status</h3>
+
+    <p id="paymentStatus"></p>
+
+</div>
+
+<div class="card">
+
+    <h3>📅 Attendance</h3>
+
+    <p id="attendancePercent"></p>
+
+</div>
+
+<div class="card">
+
+    <h3>📚 Marks</h3>
+
+    <table border="1" width="100%">
+
+        <thead>
+
+            <tr>
+
+                <th>Subject</th>
+
+                <th>Marks</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="marksTable"></tbody>
+
+    </table>
+
+</div>
+
+<div class="card">
+
+    <h3>🏆 Level</h3>
+
+    <p id="level"></p>
+
+</div>
+
+<div class="card">
+
+    <button style="position: absolute; left: 160px;" onclick="logout()">
+
+        Logout
+
+    </button>
+
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+
+<script src="firebase.js"></script>
+
+<script src="student.js"></script>
+
+</body>
+
+</html>
